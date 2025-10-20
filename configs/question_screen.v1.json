@@ -1,0 +1,9 @@
+{
+  "post_trial_questions": [
+    { "id": "q_choice", "type": "binary", "prompt": "Was the object REAL or VIRTUAL?", "options": ["real", "virtual"], "required": true },
+    { "id": "q_realism", "type": "likert_1_5", "prompt": "How realistic did it look? (1–5)", "required": true },
+    { "id": "q_confidence", "type": "likert_1_5", "prompt": "How confident are you? (1–5)", "required": true },
+    { "id": "q_stress", "type": "likert_1_5", "prompt": "How stressed did you feel? (1–5)", "required": true }
+  ],
+  "timing": { "capture_decision_time_ms": true, "auto_advance_on_complete": true }
+}

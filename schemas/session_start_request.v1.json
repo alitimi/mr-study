@@ -1,0 +1,5 @@
+{ "participant_code": "string", 
+  "device_id": "string", 
+  "paper_consent_confirmed": true, 
+  "study_id": "study1_distance_time" 
+}

@@ -1,0 +1,13 @@
+{
+  "study_id": "study1_distance_time",
+  "version": 1,
+  "blocks_order": ["distance", "time"],
+  "distance_block": { "exposure_ms": 7000, "levels": { "near_m": 2.0, "far_m": 5.0 } },
+  "time_block": { "distance_m": 3.5, "levels": { "short_ms": 4000, "long_ms": 10000 } },
+  "objects": [
+    { "id": "O1", "name": "Cake_A", "virtual_asset_id": "addr:Cake_A", "real_anchor_id": "anchor:cakeA" },
+    { "id": "O2", "name": "Cake_B", "virtual_asset_id": "addr:Cake_B", "real_anchor_id": "anchor:cakeB" }
+  ],
+  "ui": { "fixation_ms": 1000, "mask_ms": 500, "response_timeout_ms": 15000 },
+  "safety": { "allow_pause": true, "quit_combo": "menu+trigger" }
+}

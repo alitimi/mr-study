@@ -1,0 +1,40 @@
+{
+  "groups": [
+    { "id": "G1", "distance_object": "O1", "time_object": "O2", "distance_seq": "D1", "time_seq": "T1" },
+    { "id": "G2", "distance_object": "O1", "time_object": "O2", "distance_seq": "D1", "time_seq": "T2" },
+    { "id": "G3", "distance_object": "O1", "time_object": "O2", "distance_seq": "D2", "time_seq": "T1" },
+    { "id": "G4", "distance_object": "O1", "time_object": "O2", "distance_seq": "D2", "time_seq": "T2" },
+    { "id": "G5", "distance_object": "O2", "time_object": "O1", "distance_seq": "D1", "time_seq": "T1" },
+    { "id": "G6", "distance_object": "O2", "time_object": "O1", "distance_seq": "D1", "time_seq": "T2" },
+    { "id": "G7", "distance_object": "O2", "time_object": "O1", "distance_seq": "D2", "time_seq": "T1" },
+    { "id": "G8", "distance_object": "O2", "time_object": "O1", "distance_seq": "D2", "time_seq": "T2" }
+  ],
+  "distance_sequences": {
+    "D1": [
+      { "level": "near", "reality": "real" },
+      { "level": "far",  "reality": "virtual" },
+      { "level": "far",  "reality": "real" },
+      { "level": "near", "reality": "virtual" }
+    ],
+    "D2": [
+      { "level": "far",  "reality": "real" },
+      { "level": "near", "reality": "virtual" },
+      { "level": "near", "reality": "real" },
+      { "level": "far",  "reality": "virtual" }
+    ]
+  },
+  "time_sequences": {
+    "T1": [
+      { "level": "short", "reality": "real" },
+      { "level": "long",  "reality": "virtual" },
+      { "level": "long",  "reality": "real" },
+      { "level": "short", "reality": "virtual" }
+    ],
+    "T2": [
+      { "level": "long",  "reality": "real" },
+      { "level": "short", "reality": "virtual" },
+      { "level": "short", "reality": "real" },
+      { "level": "long",  "reality": "virtual" }
+    ]
+  }
+}

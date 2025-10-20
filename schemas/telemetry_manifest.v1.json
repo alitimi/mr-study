@@ -1,0 +1,7 @@
+{
+  "session_id": "string",
+  "trial_index": 1,
+  "streams": [
+    { "type": "headpose", "rate_hz": 90, "format": "parquet", "uri": "", "bytes": 0, "sha256": "" }
+  ]
+}

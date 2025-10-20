@@ -1,0 +1,13 @@
+{
+  "session_id": "string",
+  "block_type": "distance|time",
+  "block_object_id": "O1|O2",
+  "trial_index": 1,
+  "factor": { "name": "distance|time", "level": "near|far|short|long" },
+  "reality": "real|virtual",
+  "exposure_ms": 7000,
+  "timestamps": { "fixation_start": 0, "stim_on": 0, "stim_off": 0, "question_start": 0, "question_submit": 0 },
+  "anchors": { "object_pose_world": [0,0,0,0,0,0,1] },
+  "app_version": "string",
+  "plan_hash": "sha256:..."
+}

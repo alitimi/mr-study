@@ -1,0 +1,14 @@
+# general
+.DS_Store
+Thumbs.db
+
+# editor/OS
+.vscode/
+.idea/
+
+# logs
+*.log
+
+# optional future:
+node_modules/
+dist/

@@ -1,0 +1,7 @@
+{ "session_id": "string", 
+  "group_id": "G1", 
+  "plan_hash": "sha256:...", 
+  "study_config": {}, 
+  "sequences": {}, 
+  "question_screen": {} 
+}
